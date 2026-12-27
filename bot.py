@@ -65,7 +65,7 @@ class State:
 
 def prices():
     import urllib.parse
-    syms = urllib.parse.quote(json.dumps(list(NAMES.values())))
+    syms = urllib.parse.quote(json.dumps(list(NAMES.values()), separators=(",", ":")))
     rows = curl_json(f"https://data-api.binance.vision/api/v3/ticker/price?symbols={syms}")
     by = {r["symbol"]: float(r["price"]) for r in rows}
     return {k: by[v] for k, v in NAMES.items() if v in by}
