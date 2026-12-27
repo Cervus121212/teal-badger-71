@@ -64,7 +64,8 @@ class State:
         return f"mf1.{COMMIT8}.{self.counter}"
 
 def prices():
-    syms = json.dumps(list(NAMES.values()))
+    import urllib.parse
+    syms = urllib.parse.quote(json.dumps(list(NAMES.values())))
     rows = curl_json(f"https://data-api.binance.vision/api/v3/ticker/price?symbols={syms}")
     by = {r["symbol"]: float(r["price"]) for r in rows}
     return {k: by[v] for k, v in NAMES.items() if v in by}
