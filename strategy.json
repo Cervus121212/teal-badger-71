@@ -1,0 +1,6 @@
+{
+  "name": "Nusantara Perp Compass",
+  "slug": "predicted-perps-week-01",
+  "objective": "MPPM gamma=10",
+  "description": "Small-size BTC/ETH/SOL perpetuals trend bot racing live on predicted.gg for seven days. Ranked by MPPM (gamma = 10), so variance is the enemy: at most 4% of equity per name, 12% gross, fast/slow trend agreement before entry, hard stop and take-profit per position, daily profit lock and loss stop, flat at the deadline."
+}
